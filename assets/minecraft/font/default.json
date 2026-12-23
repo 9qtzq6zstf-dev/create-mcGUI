@@ -52,6 +52,15 @@
       "chars": [
         "\uEfff"
       ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/takia.png",
+      "ascent": 7,
+      "height": 8,
+      "chars": [
+        "\uE71A"
+      ]
     }
   ]
 }
