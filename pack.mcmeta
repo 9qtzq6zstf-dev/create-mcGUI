@@ -1,7 +1,15 @@
 {
   "pack": {
     "pack_format": 15,
-    "supported_formats": [15, 34],
+    "supported_formats": [15, 999],
     "description": "§f§7来自咖喱恶魔-from GALLIUM"
+  },
+  "overlays": {
+    "entries": [
+      {
+        "directory": "overlay_1.21.1",
+        "formats": [34, 999]
+      }
+    ]
   }
 }
